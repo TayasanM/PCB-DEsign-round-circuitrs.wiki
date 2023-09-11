@@ -5,6 +5,8 @@ This PCB Design to Energy Transfer Between two or More Electrical double-layer C
 * IRF520NSTRLPBF
 * R_CHIP-0603(1608-METRIC) 
 
+![](round_circuit_Schematic v19.png)
+
 
 
 
