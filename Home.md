@@ -1,0 +1,64 @@
+Welcome to the PCB-DEsign-round-circuitrs wiki!
+This PCB Design to Energy Transfer Between two or More Electrical double layer Capacitors:
+# Components
+* MCP1402T-E_OT
+* IRF520NSTRLPBF
+* R_CHIP-0603(1608-METRIC) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
