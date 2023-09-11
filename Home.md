@@ -4,8 +4,7 @@ This PCB Design to Energy Transfer Between two or More Electrical double-layer C
 * MCP1402T-E_OT
 * IRF520NSTRLPBF
 * R_CHIP-0603(1608-METRIC) 
-
-![](round_circuit_Schematic v19.png)
+![](https://github.com/TayasanM/PCB-DEsign-round-circuitrs/blob/main/round_circuit_Schematic%20v19.png)
 
 
 
